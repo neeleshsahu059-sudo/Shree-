@@ -1,0 +1,8 @@
+{
+  "name": "Neon Romance: Honey's Surprise",
+  "description": "A high-fidelity romantic surprise app featuring secure gates, an AI-powered love note generator, and celebratory fireworks.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
